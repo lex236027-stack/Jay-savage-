@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {"source":"/","destination":"/api/app?route=home"},
+    {"source":"/owner","destination":"/api/app?route=owner"},
+    {"source":"/client","destination":"/api/app?route=client"},
+    {"source":"/signin","destination":"/api/app?route=signin"},
+    {"source":"/confirm","destination":"/api/app?route=confirm"},
+    {"source":"/logout","destination":"/api/app?route=logout"},
+    {"source":"/webhooks/stripe","destination":"/api/app?route=stripe"}
+  ]
+}
